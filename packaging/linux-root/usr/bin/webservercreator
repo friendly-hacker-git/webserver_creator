@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# Made with Open Code (AI) for the world
+# Webserver Creator launcher (installed as /usr/bin/webservercreator).
+set -euo pipefail
+HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+if [ -f "$HERE/webservercreator/app.py" ]; then
+    LIB="$HERE"
+else
+    LIB="/usr/lib/webservercreator"
+fi
+exec python3 -m webservercreator.app "$@"

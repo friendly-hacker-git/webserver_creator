@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Webserver Creator
+Comment=Create and manage small web servers with one click
+# The program asks for the administrator password itself (pkexec) and
+# hands the display environment over to the root process.
+Exec=/usr/bin/webservercreator --gui
+Icon=preferences-system-network
+Terminal=false
+Categories=System;Network;Utility;
+Keywords=webserver;php;server;apache;create;

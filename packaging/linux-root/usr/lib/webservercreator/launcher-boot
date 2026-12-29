@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Made with Open Code (AI) for the world
+# Starts every managed server whose state is "on" (the state survives
+# the reboot). Output goes to the journal so problems stay visible.
+exec /usr/bin/webservercreator start-all

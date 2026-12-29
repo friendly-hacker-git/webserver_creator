@@ -1,0 +1,81 @@
+{
+  "name": "webservercreator",
+  "app": "Webserver Creator",
+  "version": "1.1.0",
+  "release": 1,
+  "summary": "Create and manage simple PHP web servers",
+  "description": [
+    "Creates simple web servers (PHP/HTML/CSS/JS) on own ports with a GTK window and a text interface.",
+    "A fresh document root receives the empty public web template.",
+    "Server states survive reboots (boot service).",
+    "Optional discovery of the family web projects + Apache2 control."
+  ],
+  "license": "CC0-1.0",
+  "maintainer": "Open Code (AI) with @FriendlyHacker <noreply@localhost>",
+  "depends": {
+    "deb": [
+      "php-cli (>= 8.2)",
+      "python3",
+      "python3-gi",
+      "gir1.2-gtk-3.0"
+    ],
+    "rpm": [
+      "php-cli",
+      "python3",
+      "python3-gobject",
+      "gtk3"
+    ],
+    "arch": [
+      "php",
+      "python",
+      "python-gobject",
+      "gtk3"
+    ]
+  },
+  "targets": [
+    "deb",
+    "rpm",
+    "arch"
+  ],
+  "deb_arches": [
+    "all"
+  ],
+  "outputs": {
+    "deb_debian": "Webserver_Creator_Debian.deb",
+    "deb_ubuntu": "Webserver_Creator_Ubuntu.deb",
+    "rpm": "Webserver_Creator_Fedora.rpm",
+    "arch": "Webserver_Creator_Arch.pkg.tar.zst"
+  },
+  "linux_root": "packaging/linux-root",
+  "linux_files": [
+    {
+      "src": "webservercreator",
+      "dest": "usr/lib/webservercreator/webservercreator"
+    },
+    {
+      "src": "packaging/template",
+      "dest": "usr/share/webservercreator/template"
+    },
+    {
+      "src": "launcher",
+      "dest": "usr/bin/webservercreator",
+      "mode": "755"
+    },
+    {
+      "src": "packaging/linux-root/usr/lib/webservercreator/launcher-boot",
+      "dest": "usr/lib/webservercreator/launcher-boot",
+      "mode": "755"
+    }
+  ],
+  "homepage": "https://github.com/opencode-ai/webservercreator",
+  "linux_links": [
+    {
+      "path": "usr/lib/systemd/system/multi-user.target.wants/webservercreator-boot.service",
+      "target": "../webservercreator-boot.service"
+    }
+  ],
+  "remove": [
+    "usr/lib/webservercreator/webservercreator/__pycache__",
+    "usr/lib/systemd/system/webservercreator.service"
+  ]
+}

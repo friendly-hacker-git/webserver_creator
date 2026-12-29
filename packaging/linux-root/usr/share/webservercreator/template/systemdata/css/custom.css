@@ -1,0 +1,76 @@
+@charset "UTF-8";
+
+/* Made with Open Code (AI) for the world */
+
+/* ===================================================================================== */
+/*  CUSTOM.CSS  –  PUBLIC HTML TEMPLATE                                                  */
+/*  ===================================================================================== */
+/*                                                                                       */
+/*  This file contains ONLY the rules that belong to THIS project.                       */
+/*  Shared look (links, header, theme switch, footer, buttons, cards, dialogs)            */
+/*  lives in "my-design-general.css" and is loaded through "base.layout.css"              */
+/*  BEFORE this file.                                                                    */
+/*                                                                                       */
+/*  The template has two pages:                                                          */
+/*    • App/index.html          – blank page (body class "page-app")                     */
+/*    • App/settings/index.php  – translation settings (body class "page-settings")      */
+/*                                                                                       */
+/*  Add your own rules at the bottom under "ADD YOUR OWN RULES".                         */
+/*  ===================================================================================== */
+
+/* ===================================================================================== */
+/*  PAGE SUBTITLE                                                                        */
+/*  ===================================================================================== */
+/*  Small grey text underneath the page title. */
+
+.page-subtitle {
+    color: var(--text-muted);
+    margin: 0 0 1.5rem 0;
+}
+
+/* ===================================================================================== */
+/*  STATUS HEADER ACTIONS                                                               */
+/* ===================================================================================== */
+/*  Same header design as the public WoL project: the page title is centered and        */
+/*  underlined (see ".status-header" / ".status-title" in my-design-general.css),        */
+/*  while the buttons sit together in a group on the right side.                         */
+
+.status-header .header-actions {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+}
+
+/* The settings link (gear icon) looks exactly like the theme switch. The class
+   "theme-toggle" is reused for that, only the underline of the link is removed. */
+a.theme-toggle.settings-btn {
+    text-decoration: none;
+}
+
+/* ===================================================================================== */
+/*  ACCENT COLOUR: GREY                                                                  */
+/*  ===================================================================================== */
+/*  The values below override the theme's accent colour for this page.                   */
+/*  Dark and light theme each get their own shade of grey.                               */
+
+.page-app,
+.page-settings {
+    --accent:      #9099a3;   /* grey – dark theme  */
+    --accent-soft: #262b33;
+    --accent-text: #0e1216;
+}
+html[data-theme='light'] .page-app,
+html[data-theme='light'] .page-settings {
+    --accent:      #6b7280;   /* grey – light theme */
+    --accent-soft: #e5e7eb;
+    --accent-text: #ffffff;
+}
+
+/* ====================================================================================== */
+/*  ADD YOUR OWN RULES:                                                                  */
+/*  Add your personal styles below this line.                                            */
+/* ====================================================================================== */

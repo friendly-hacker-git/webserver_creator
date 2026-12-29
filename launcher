@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+# Made with Open Code (AI) for the world
+# Webserver Creator launcher (installed as /usr/bin/webservercreator).
+set -euo pipefail
+HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+if [ -f "$HERE/webservercreator/app.py" ]; then
+    LIB="$HERE"
+else
+    LIB="/usr/lib/webservercreator"
+fi
+# python3 -m only finds the package when its folder is on the module
+# path - without this line every start outside the package folder died
+# with "No module named webservercreator" (a launcher's working
+# directory is never the package folder).
+export PYTHONPATH="$LIB${PYTHONPATH:+:$PYTHONPATH}"
+exec python3 -m webservercreator.app "$@"

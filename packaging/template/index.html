@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<!-- Made with Open Code (AI) for the world -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title> </title>
+  <!-- This is a redirect page. The actual application is in the "App/" subdirectory.
+       This modular structure allows combining multiple projects. You can replace
+       this redirect with your own overview page or adjust the target as needed. -->
+  <meta http-equiv="refresh" content="0; url=App/">
+  <link rel="canonical" href="App/">
+
+  <!-- Favicon block -->
+
+  <!-- Website favicon and icon for website links via ".lnk" file (16x16 pixels, icon format) -->
+  <link rel="shortcut icon" href="systemdata/images/Favicon/favicon.ico">
+
+  <!-- Further favicon file (32x32 pixels, PNG format) -->
+  <link rel="icon" type="image/png" href="systemdata/images/Favicon/favicon.png" sizes="32x32">
+
+  <!-- Further, larger favicon file -->
+  <link rel="icon" type="image/png" href="systemdata/images/Favicon/favicon128.png" sizes="128x128">
+
+  <!-- Further, even larger favicon file -->
+  <link rel="icon" type="image/png" href="systemdata/images/Favicon/favicon192.png" sizes="192x192">
+
+  <!-- Icon for Apple devices, WhatsApp links, Instagram links, etc. -->
+  <link rel="apple-touch-icon" sizes="180x180" href="systemdata/images/Favicon/apple-touch-icon.png">
+
+  <!-- Tile colour (background colour) in the Windows menu when the page is linked there -->
+  <meta name="msapplication-TileColor" content="#000000">
+
+  <!-- Icon for linking the page in the Windows start menu (tile icon) -->
+  <meta name="msapplication-TileImage" content="systemdata/images/Favicon/mstile-144x144.png">
+
+  <!-- Icon for other Windows details -->
+  <meta name="msapplication-square150x150logo" content="systemdata/images/Favicon/mstile-150x150.png">
+
+  <!-- Colour for the browser search bar etc. (preferred for mobile browsers) -->
+  <meta name="theme-color" content="#000000">
+
+  <!-- Colour for browsers as above, but specifically for Internet Explorer on Windows Phones -->
+  <meta name="msapplication-navbutton-color" content="#000000">
+
+  <!-- Whether browsers (e.g. Chrome on a phone) may add the page to the home screen as a web app -->
+  <meta name="mobile-web-app-capable" content="yes">
+
+  <!-- End favicon block -->
+
+  <!-- Apply the saved colour scheme BEFORE the page is drawn (prevents a short
+       flash of the wrong colour). Without a saved choice the browser default applies; the fallback stays "dark". -->
+  <script type="text/javascript">
+    (function(){
+      var theme = localStorage.getItem('theme');
+      if (!theme) {
+        theme = (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) ? 'light' : 'dark';
+      }
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+
+  <!-- CSS -->
+
+  <link rel="stylesheet" href="systemdata/css/base.layout.css?v=3" type="text/css" media="all" />
+
+  <!-- End CSS -->
+</head>
+<body class="no-js tmpl-index html-default layout-1col_3 lang-en page-app">
+
+  <script type="text/javascript">document.body.className=(document.body.className.replace(/(\s|^)no-js(\s|$)/, '$1$2') + ' js').replace(/^\s+|\s+$/g, "");</script>
+  <a id="top" class="skiplink-anchor"></a>
+
+  <noscript class="jswarn-global jsremove">
+    <div>
+      <strong>JavaScript appears to be disabled in your browser.</strong><br />You must enable JavaScript in your browser to use all features of this website.
+    </div>
+  </noscript>
+
+  <div class="ym-column">
+  <div class="ym-col3" role="main">
+  <div class="ym-cbox ym-clearfix">
+  <div class="ym-contain-fl">
+    <a id="content" name="content" class="skiplink-anchor"></a>
+
+    <!-- Header: centered underlined title, action buttons on the right -->
+    <header class="page-header status-header">
+      <h1 class="page-title status-title">App</h1>
+      <div class="header-actions">
+        <a href="App/settings/index.php" class="theme-toggle settings-btn" aria-label="Settings" title="Settings">
+          <img class="theme-icon" src="systemdata/images/Buttons_etc/gear.svg" alt="" />
+        </a>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch color scheme">
+          <img class="theme-icon theme-moon" src="systemdata/images/Buttons_etc/moon.svg" alt="" />
+          <img class="theme-icon theme-sun"  src="systemdata/images/Buttons_etc/sun.svg"  alt="" />
+        </button>
+      </div>
+    </header>
+
+    <div class="item-page">
+      <h1 class="page-title"></h1>
+      <p class="page-subtitle">Loading … <a href="App/">Click here if nothing happens within 5 seconds.</a></p>
+      <footer class="page-footer">
+        Made with Open Code (AI) for the world
+      </footer>
+    </div>
+
+  </div>
+  </div>
+  </div>
+  </div>
+  <!-- IE6 and IE7 column clearing to simulate equal height -->
+  <div class="ym-ie-clearing">&nbsp;</div>
+
+  <!-- Colour scheme switch script (dark / light) -->
+  <script type="text/javascript">
+    (function(){
+      var btn = document.getElementById('theme-toggle');
+      btn.addEventListener('click', function(){
+        var html = document.documentElement;
+        var next = (html.getAttribute('data-theme') === 'dark') ? 'light' : 'dark';
+        html.setAttribute('data-theme', next);
+        localStorage.setItem('theme', next);
+      });
+    })();
+  </script>
+
+</body>
+</html>
