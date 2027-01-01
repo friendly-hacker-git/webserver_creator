@@ -20,7 +20,7 @@ addition for my web GUI projects.
 It creates small web servers on different ports so you can run multiple web
 servers on one machine or in one container.
 
-It can also manage the web servers you allready run on your machine.
+It can also manage the web servers you already run on your machine.
 
 
 This toll makes web server hosting easy and beginner friendly for everyone!
